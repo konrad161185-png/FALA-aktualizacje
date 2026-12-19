@@ -4,9 +4,15 @@ Słuchaj radia na telefonie, tablecie i telewizorze. Na telefonie i tablecie mo�
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)** · [Przykładowe stacje i podcasty](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/FALA_przykladowe_stacje.fala)
 
-## Nowości w wersji 0.54
+## Nowości w wersji 0.55
 
-Jeden plik APK dla telefonów, tabletów i Android TV z Androidem 8.0 lub nowszym.
+- **Android TV** – przycisk Szukaj pozwala znaleźć stację w swojej bibliotece lub w serwisie Radio Browser. Znacznik ✓ oznacza zapisany adres. Przed dodaniem strumienia HTTP zobaczysz ostrzeżenie.
+- **Pogoda** – w trybie W trasie zobaczysz miejscowość i flagę kraju, jeśli uda się go rozpoznać. Przy ręcznym wyborze flaga odpowiada wybranej miejscowości. GPS jest opcjonalny.
+- **FALA Drive** – flaga przy temperaturze i poprawione odstępy od pasków systemowych Androida.
+- **Prywatność i bezpieczeństwo** – nowe informacje o uprawnieniach i licencji, weryfikacja podpisu oraz plików licencji i katalogu TV. Wyłączono automatyczne kopie Androida. Przed zmianą urządzenia zapisz własną kopię .fala.
+- **Odtwarzanie** – preferowane połączenia HTTPS dla wybranych stacji RMF i VOX FM oraz dodatkowa kontrola przekierowań i rozmiaru pobieranych danych.
+
+Jeden APK na telefony, tablety i Android TV od Androida 8.0. Aby zachować bibliotekę, otwórz Fala.apk i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Plik przykładowych stacji i podcastów jest opcjonalny. Licencję znajdziesz w aplikacji oraz w załączniku LICENSE.txt.
 
 ## Radio na telewizorze
 
@@ -32,3 +38,4 @@ Otwórz Fala.apk na urządzeniu. Przy aktualizacji wybierz **Aktualizuj** i zach
 Wersje testowe do 0.39 są osobną aplikacją. Dane można przenieść przez **Ustawienia → Kopia zapasowa**.
 
 © Konrad Kowalczyk
+

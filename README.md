@@ -4,6 +4,13 @@ Słuchaj radia na telefonie, tablecie i telewizorze. Na telefonie i tablecie mo�
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)** · [Przykładowe stacje i podcasty](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/FALA_przykladowe_stacje.fala)
 
+## Nowości w wersji 0.56 na TV
+
+- Zaznacz wykres EQ i naciśnij **OK**, aby powiększyć wizualizację. Strzałki w lewo i prawo przełączają stacje. Kolejne **OK** przywraca listę.
+- Logo stacji widać obok nazwy, a okładkę osobno. FALA wyszukuje brakujące logotypy i pobiera dane utworów oraz audycji, gdy są dostępne.
+- Przytrzymaj **OK** na stacji, aby zmienić jej miejsce, nazwę, logo lub jakość albo dodać ją do ulubionych.
+- W ustawieniach znajdziesz pięć motywów, tryb pełnoekranowy, wygaszacz, wyłącznik czasowy i pogodę dla wybranej miejscowości.
+
 ## Nowości w wersji 0.55
 
 - **Android TV** – przycisk Szukaj pozwala znaleźć stację w swojej bibliotece lub w serwisie Radio Browser. Znacznik ✓ oznacza zapisany adres. Przed dodaniem strumienia HTTP zobaczysz ostrzeżenie.
@@ -17,8 +24,8 @@ Jeden APK na telefony, tablety i Android TV od Androida 8.0. Aby zachować bibli
 ## Radio na telewizorze
 
 - Wybieraj stacje strzałkami pilota i zatwierdzaj przyciskiem OK. Pierwsze uruchomienie z pustą biblioteką dodaje 14 stacji z logotypami.
-- Na ekranie zobaczysz tytuł utworu, wykonawcę i okładkę, jeśli uda się ją dopasować. W pozostałych przypadkach wyświetli się logo stacji.
-- Przycisk EQ otwiera pięć wizualizacji. Domyślnie działa animacja. Pomiar odtwarzanego dźwięku wymaga zgody Androida na dostęp do mikrofonu.
+- Na ekranie zobaczysz tytuł utworu, wykonawcę i okładkę, jeśli uda się ją dopasować. Gdy brakuje okładki, widać płytę winylową. Logo pozostaje obok nazwy stacji.
+- W ustawieniach EQ możesz wybrać jedną z pięciu wizualizacji. Domyślnie działa animacja. Pomiar odtwarzanego dźwięku wymaga zgody Androida na dostęp do mikrofonu.
 - Wybierz **Import stacji**, aby dodać stacje i osadzone logotypy z kopii .fala. Program pomija powtarzające się adresy i zachowuje dotychczasowe ustawienia.
 
 ## Telefon i tablet
@@ -38,4 +45,5 @@ Otwórz Fala.apk na urządzeniu. Przy aktualizacji wybierz **Aktualizuj** i zach
 Wersje testowe do 0.39 są osobną aplikacją. Dane można przenieść przez **Ustawienia → Kopia zapasowa**.
 
 © Konrad Kowalczyk
+
 

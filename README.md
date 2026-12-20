@@ -4,6 +4,18 @@ Słuchaj radia na telefonie, tablecie i telewizorze. Na telefonie i tablecie mo�
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)** · [Przykładowe stacje i podcasty](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/FALA_przykladowe_stacje.fala)
 
+## FALA 0.57 dla Androida i Android TV
+
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Przykładowa biblioteka jest opcjonalna.
+
+- **Święta** w menu Motyw dodają zimowe tło, padający śnieg i lampki reagujące na EQ.
+- **Teraz gra** na TV pokazuje dużą okładkę, tytuł, pogodę i wizualizację. W ustawieniach można wrócić do klasycznego EQ, wybrać nocny wygaszacz i doprecyzować miejscowość.
+- **Grupy stacji** ułatwiają porządkowanie biblioteki. Przytrzymaj kafelek, aby przypisać stację do kilku grup. Na TV dostępne są też historia stacji, podgląd importu i cofnięcie ostatniego importu.
+- **Sprawdź moje stacje** sprawdza odpowiedzi serwerów. Poprawiliśmy również obsługę pilota, ponawianie połączeń, metadane i dopasowanie okładek.
+- **Telefon i tablet** pozwalają zmieniać tempo podcastów od 0,75× do 2× i wznawiać długie nagrania.
+
+Nowa wersja odczytuje poprzednie kopie. Pliki z grupami zapisane przez 0.57 wymagają wersji 0.57 lub nowszej. Zachowaj starszą kopię na wypadek powrotu do 0.56.
+
 ## Nowości w wersji 0.56 na TV
 
 - Zaznacz wykres EQ i naciśnij **OK**, aby powiększyć wizualizację. Strzałki w lewo i prawo przełączają stacje. Kolejne **OK** przywraca listę.

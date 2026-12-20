@@ -2,11 +2,17 @@
 
 Słuchaj radia na telefonie, tablecie i telewizorze. Na telefonie i tablecie możesz też odtwarzać podcasty i własną muzykę.
 
-**[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)** · [Przykładowe stacje i podcasty](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/FALA_przykladowe_stacje.fala)
+**[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)**
+
+## FALA 0.58 dla Androida i Android TV
+
+W motywie **Święta** na telefonie i tablecie widać teraz choinkę i padający śnieg. Lampki reagują na bas muzyki także na Android TV. Jeśli nie pulsują, sprawdź opcję **Pomiar** w ustawieniach wizualizacji dźwięku.
+
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji, aby zachować bibliotekę.
 
 ## FALA 0.57 dla Androida i Android TV
 
-Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Przykładowa biblioteka jest opcjonalna.
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji.
 
 - **Święta** w menu Motyw dodają zimowe tło, padający śnieg i lampki reagujące na EQ.
 - **Teraz gra** na TV pokazuje dużą okładkę, tytuł, pogodę i wizualizację. W ustawieniach można wrócić do klasycznego EQ, wybrać nocny wygaszacz i doprecyzować miejscowość.
@@ -31,7 +37,7 @@ Nowa wersja odczytuje poprzednie kopie. Pliki z grupami zapisane przez 0.57 wyma
 - **Prywatność i bezpieczeństwo** – nowe informacje o uprawnieniach i licencji, weryfikacja podpisu oraz plików licencji i katalogu TV. Wyłączono automatyczne kopie Androida. Przed zmianą urządzenia zapisz własną kopię .fala.
 - **Odtwarzanie** – preferowane połączenia HTTPS dla wybranych stacji RMF i VOX FM oraz dodatkowa kontrola przekierowań i rozmiaru pobieranych danych.
 
-Jeden APK na telefony, tablety i Android TV od Androida 8.0. Aby zachować bibliotekę, otwórz Fala.apk i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Plik przykładowych stacji i podcastów jest opcjonalny. Licencję znajdziesz w aplikacji oraz w załączniku LICENSE.txt.
+Jeden APK na telefony, tablety i Android TV od Androida 8.0. Aby zachować bibliotekę, otwórz Fala.apk i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Licencję znajdziesz w aplikacji.
 
 ## Radio na telewizorze
 

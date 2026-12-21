@@ -4,6 +4,14 @@ Słuchaj radia i podcastów na telefonie, tablecie i telewizorze. Na telefonie i
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)**
 
+## FALA 0.63 dla Androida i Android TV
+
+- **Szybszy powrót do radia.** Po odzyskaniu połączenia z internetem aplikacja ponawia próbę odtworzenia wybranej stacji.
+- **Krótsze oczekiwanie.** W zwykłym trybie radia przerwa między próbami wynosi maksymalnie 12 sekund. Gdy nie ma sieci, FALA sprawdza jej dostępność co 5 sekund. Samo otwarcie strumienia może potrwać dłużej.
+- **Wolniejsze serwery.** FALA daje im więcej czasu na odpowiedź i lepiej wykrywa nieoczekiwane zatrzymanie odtwarzacza.
+
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji, aby zachować bibliotekę.
+
 ## FALA 0.62 dla Androida i Android TV
 
 ### Android TV

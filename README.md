@@ -4,6 +4,21 @@ Słuchaj radia i podcastów na telefonie, tablecie i telewizorze. Na telefonie i
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)**
 
+## FALA 0.62 dla Androida i Android TV
+
+### Android TV
+- Wybierz **☰ FALA** w lewym górnym rogu i naciśnij **OK**. Boczne menu daje szybki dostęp do stacji, podcastów, pogody, wyłącznika czasowego i ustawień. **Wstecz** zamyka menu bez zatrzymywania radia.
+- Podmenu mają granatowe tło, jasne napisy i wyraźne podświetlenie wyboru. W sekcji **Wygląd** znak ✓ wskazuje aktywny motyw.
+- Zwiększyliśmy bufor dźwięku w trybie zgodności, aby ograniczyć krótkie przerwy w odtwarzaniu.
+
+### Telefon i tablet
+- W motywie **Święta** lampki reagują na muzykę także po powiększeniu EQ, w pionie i w poziomie.
+- Stuknij raz w duży EQ, żeby zmienić stację lub głośność. Na niskim ekranie poziomym przyciski i suwak mieszczą się w jednym rzędzie.
+- Po obrocie ekranu i powrocie do radia ikony roamingu, samochodu i ustawień pozostają po prawej stronie.
+- Na tablecie okna dialogowe mają granatowe tło, jasny tekst i miętowe akcenty.
+
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji, aby zachować bibliotekę.
+
 ## FALA 0.59 dla Androida i Android TV
 
 - **Podcasty na TV** — wyszukaj serię w Apple Podcasts lub dodaj adres RSS. Pilotem możesz wybrać odcinek, przewijać, zmieniać tempo i wrócić do miejsca, w którym przerwałeś słuchanie.
@@ -43,7 +58,7 @@ Nowa wersja odczytuje poprzednie kopie. Pliki z grupami zapisane przez 0.57 wyma
 - **Pogoda** – w trybie W trasie zobaczysz miejscowość i flagę kraju, jeśli uda się go rozpoznać. Przy ręcznym wyborze flaga odpowiada wybranej miejscowości. GPS jest opcjonalny.
 - **FALA Drive** – flaga przy temperaturze i poprawione odstępy od pasków systemowych Androida.
 - **Prywatność i bezpieczeństwo** – nowe informacje o uprawnieniach i licencji, weryfikacja podpisu oraz plików licencji i katalogu TV. Wyłączono automatyczne kopie Androida. Przed zmianą urządzenia zapisz własną kopię .fala.
-- **Odtwarzanie** – preferowane połączenia HTTPS dla wybranych stacji RMF i VOX FM oraz dodatkowa kontrola przekierowań i rozmiaru pobieranych danych.
+- **Odtwarzanie** – preferowane połączenia HTTPS dla wybranych stacji oraz dodatkowa kontrola przekierowań i rozmiaru pobieranych danych.
 
 Jeden APK na telefony, tablety i Android TV od Androida 8.0. Aby zachować bibliotekę, otwórz Fala.apk i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji. Licencję znajdziesz w aplikacji.
 

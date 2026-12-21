@@ -1,8 +1,16 @@
 # FALA na Androida i Android TV
 
-Słuchaj radia na telefonie, tablecie i telewizorze. Na telefonie i tablecie możesz też odtwarzać podcasty i własną muzykę.
+Słuchaj radia i podcastów na telefonie, tablecie i telewizorze. Na telefonie i tablecie możesz też odtwarzać własną muzykę.
 
 **[Pobierz Fala.apk](https://github.com/konrad161185-png/FALA-aktualizacje/releases/latest/download/Fala.apk)**
+
+## FALA 0.59 dla Androida i Android TV
+
+- **Podcasty na TV** — wyszukaj serię w Apple Podcasts lub dodaj adres RSS. Pilotem możesz wybrać odcinek, przewijać, zmieniać tempo i wrócić do miejsca, w którym przerwałeś słuchanie.
+- **YouTube na telefonie i tablecie** — ikona pełnego ekranu powiększa film. Wstecz przywraca widok z playlistą.
+- **Motyw Święta** — zegar i pogoda są teraz u góry. Kafelki stacji przypominają te z TV, a widok radia nie zawiera cytatów.
+
+Pobierz **Fala.apk** i wybierz **Aktualizuj** bez odinstalowywania poprzedniej wersji, aby zachować bibliotekę.
 
 ## FALA 0.58 dla Androida i Android TV
 
